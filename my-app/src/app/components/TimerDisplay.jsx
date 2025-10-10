@@ -57,7 +57,7 @@ export default function TimerComponent() {
   };
 
   return (
-    <div className="flex justify-center items-center h-screen bg-gray-50">
+    <div className="flex justify-center items-center h-screen">
       {/* Carte principale avec progress bar autour */}
       <div className="relative w-96 p-6 rounded-2xl bg-gray-100 shadow-md text-center overflow-hidden">
         
